@@ -3,6 +3,11 @@
 ### Every Ball. Every Fan. Every Insight.
 
 An AI-powered real-time cricket match centre combining zero-loss WebSocket delivery, grounded cricket intelligence, server-enforced over predictions, live fan chat moderation, and horizontally scalable Redis Pub/Sub distribution.
+## Live Demo
+
+- **Frontend:** https://krikbuzz-frontend.vercel.app/
+- **Backend Health:** https://krikbuzz-backend-9gj0.onrender.com/actuator/health
+- **GitHub:** https://github.com/RAMPRASAD040407/krikbuzz-live
 
 ---
 
@@ -140,7 +145,7 @@ node loadtest/ws-load-test.mjs http://localhost:8080 ws://localhost:8080 50 4
 | Redis Pub/Sub horizontal layer | Implemented | Toggleable via `REDIS_ENABLED=true` |
 | PWA offline scorecard & wicket alerts | Implemented | Cached shell + stale-data warning banner |
 | Docker Compose & GitHub Actions CI | Implemented | Ready for cloud deployment |
-| | Public cloud deployment | Implemented | Frontend on Vercel, backend on Render, PostgreSQL on Render | | Pending user hosting creds | Deploy via Render/Railway/Fly.io + Vercel |
+| | Public cloud deployment | Implemented | Frontend on Vercel, backend on Render, PostgreSQL on Render | 
 
 ---
 
