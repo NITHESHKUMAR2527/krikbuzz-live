@@ -140,7 +140,7 @@ node loadtest/ws-load-test.mjs http://localhost:8080 ws://localhost:8080 50 4
 | Redis Pub/Sub horizontal layer | Implemented | Toggleable via `REDIS_ENABLED=true` |
 | PWA offline scorecard & wicket alerts | Implemented | Cached shell + stale-data warning banner |
 | Docker Compose & GitHub Actions CI | Implemented | Ready for cloud deployment |
-| Public cloud deployment | Pending user hosting creds | Deploy via Render/Railway/Fly.io + Vercel |
+| | Public cloud deployment | Implemented | Frontend on Vercel, backend on Render, PostgreSQL on Render | | Pending user hosting creds | Deploy via Render/Railway/Fly.io + Vercel |
 
 ---
 
