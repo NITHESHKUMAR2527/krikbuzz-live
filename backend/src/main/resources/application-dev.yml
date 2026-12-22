@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/krikbuzz;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH;AUTO_SERVER=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    database-platform: org.hibernate.dialect.H2Dialect
+  h2:
+    console:
+      enabled: false
+
+app:
+  redis:
+    enabled: ${REDIS_ENABLED:false}
+  admin:
+    email: ${ADMIN_EMAIL:admin@krikbuzz.live}
+    password: ${ADMIN_PASSWORD:AdminKrikbuzz2026!}
+    name: ${ADMIN_NAME:Match Admin}
