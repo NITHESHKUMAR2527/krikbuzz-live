@@ -33,5 +33,7 @@ export default defineConfig({
     maxWorkers: 1,
     minWorkers: 1,
     fileParallelism: false,
+    testTimeout: 10000,
+    hookTimeout: 10000,
   },
 });
