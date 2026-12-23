@@ -29,7 +29,7 @@ export default defineConfig({
     globals: true,
     setupFiles: './src/test/setup.ts',
     css: false,
-    pool: 'threads',
+    pool: 'forks',
     maxWorkers: 1,
     minWorkers: 1,
     fileParallelism: false,
